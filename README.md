@@ -1,1 +1,1 @@
-# VnToZhTranslatorFull
+# HyperTranslate
